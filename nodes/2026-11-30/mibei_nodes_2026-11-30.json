@@ -418,8 +418,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202611/1130Clashilp.yaml",
-      "https://aa.mibei77.com/202611/11.3064bagqd.txt"
+      "https://aa.mibei77.com/202611/11.3064bagqd.txt",
+      "https://aa.mibei77.com/202611/1130Clashilp.yaml"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202611/11.3064bagqd.txt"
@@ -436,5 +436,5 @@
       "complete_nodes_count": 0
     }
   },
-  "crawl_time": "2026-11-30 15:00:06"
+  "crawl_time": "2026-11-30 16:00:06"
 }

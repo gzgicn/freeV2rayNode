@@ -424,8 +424,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.0264bagtr.txt",
-      "https://aa.mibei77.com/202612/1202Clashikl.yaml"
+      "https://aa.mibei77.com/202612/1202Clashikl.yaml",
+      "https://aa.mibei77.com/202612/12.0264bagtr.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.0264bagtr.txt"
@@ -442,5 +442,5 @@
       "complete_nodes_count": 0
     }
   },
-  "crawl_time": "2026-12-02 14:00:07"
+  "crawl_time": "2026-12-02 15:00:06"
 }

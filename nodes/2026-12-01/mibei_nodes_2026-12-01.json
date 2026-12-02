@@ -352,8 +352,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.0164bager.txt",
-      "https://aa.mibei77.com/202612/1201Clashikl.yaml"
+      "https://aa.mibei77.com/202612/1201Clashikl.yaml",
+      "https://aa.mibei77.com/202612/12.0164bager.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.0164bager.txt"
@@ -370,5 +370,5 @@
       "complete_nodes_count": 0
     }
   },
-  "crawl_time": "2026-12-02 08:00:05"
+  "crawl_time": "2026-12-02 09:00:05"
 }

@@ -484,8 +484,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/1211Clashiku.yaml",
-      "https://aa.mibei77.com/202612/12.1164bafwq.txt"
+      "https://aa.mibei77.com/202612/12.1164bafwq.txt",
+      "https://aa.mibei77.com/202612/1211Clashiku.yaml"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.1164bafwq.txt"
@@ -502,5 +502,5 @@
       "complete_nodes_count": 2
     }
   },
-  "crawl_time": "2026-12-11 20:00:07"
+  "crawl_time": "2026-12-11 21:00:06"
 }

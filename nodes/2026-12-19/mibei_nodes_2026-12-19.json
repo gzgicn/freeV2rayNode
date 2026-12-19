@@ -488,8 +488,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.1964bafgt.txt",
-      "https://aa.mibei77.com/202612/1219Clashioq.yaml"
+      "https://aa.mibei77.com/202612/1219Clashioq.yaml",
+      "https://aa.mibei77.com/202612/12.1964bafgt.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.1964bafgt.txt"
@@ -506,5 +506,5 @@
       "complete_nodes_count": 85
     }
   },
-  "crawl_time": "2026-12-19 23:00:03"
+  "crawl_time": "2026-12-20 02:00:04"
 }

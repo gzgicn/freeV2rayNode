@@ -458,8 +458,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/1220Clashiol.yaml",
-      "https://aa.mibei77.com/202612/12.2064bagte.txt"
+      "https://aa.mibei77.com/202612/12.2064bagte.txt",
+      "https://aa.mibei77.com/202612/1220Clashiol.yaml"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.2064bagte.txt"
@@ -476,5 +476,5 @@
       "complete_nodes_count": 95
     }
   },
-  "crawl_time": "2026-12-21 00:00:04"
+  "crawl_time": "2026-12-21 07:00:04"
 }

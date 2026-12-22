@@ -358,8 +358,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.2264bagqs.txt",
-      "https://aa.mibei77.com/202612/1222Clashikv.yaml"
+      "https://aa.mibei77.com/202612/1222Clashikv.yaml",
+      "https://aa.mibei77.com/202612/12.2264bagqs.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.2264bagqs.txt"
@@ -376,5 +376,5 @@
       "complete_nodes_count": 16
     }
   },
-  "crawl_time": "2026-12-22 16:00:33"
+  "crawl_time": "2026-12-22 19:00:07"
 }

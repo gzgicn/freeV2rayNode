@@ -330,8 +330,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.2764bafra.txt",
-      "https://aa.mibei77.com/202612/1227Clashuik.yaml"
+      "https://aa.mibei77.com/202612/1227Clashuik.yaml",
+      "https://aa.mibei77.com/202612/12.2764bafra.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.2764bafra.txt"
@@ -348,5 +348,5 @@
       "complete_nodes_count": 0
     }
   },
-  "crawl_time": "2026-12-28 00:00:05"
+  "crawl_time": "2026-12-28 05:00:04"
 }

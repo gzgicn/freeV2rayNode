@@ -228,8 +228,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/1229Clashjko.yaml",
-      "https://aa.mibei77.com/202612/12.2964bafvg.txt"
+      "https://aa.mibei77.com/202612/12.2964bafvg.txt",
+      "https://aa.mibei77.com/202612/1229Clashjko.yaml"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.2964bafvg.txt"
@@ -246,5 +246,5 @@
       "complete_nodes_count": 0
     }
   },
-  "crawl_time": "2026-12-30 04:00:02"
+  "crawl_time": "2026-12-30 05:00:03"
 }

@@ -280,8 +280,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.3064bafte.txt",
-      "https://aa.mibei77.com/202612/1230Clashkop.yaml"
+      "https://aa.mibei77.com/202612/1230Clashkop.yaml",
+      "https://aa.mibei77.com/202612/12.3064bafte.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.3064bafte.txt"
@@ -298,5 +298,5 @@
       "complete_nodes_count": 0
     }
   },
-  "crawl_time": "2026-12-31 00:00:04"
+  "crawl_time": "2026-12-31 01:00:02"
 }

@@ -268,8 +268,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.3164bafxa.txt",
-      "https://aa.mibei77.com/202612/1231Clashiqa.yaml"
+      "https://aa.mibei77.com/202612/1231Clashiqa.yaml",
+      "https://aa.mibei77.com/202612/12.3164bafxa.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.3164bafxa.txt"
@@ -286,5 +286,5 @@
       "complete_nodes_count": 2
     }
   },
-  "crawl_time": "2027-01-01 02:00:03"
+  "crawl_time": "2027-01-01 03:00:03"
 }

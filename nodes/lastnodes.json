@@ -316,8 +316,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202701/01.0264bavgt.txt",
-      "https://aa.mibei77.com/202701/0102Clashiko.yaml"
+      "https://aa.mibei77.com/202701/0102Clashiko.yaml",
+      "https://aa.mibei77.com/202701/01.0264bavgt.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202701/01.0264bavgt.txt"
@@ -334,5 +334,5 @@
       "complete_nodes_count": 1
     }
   },
-  "crawl_time": "2027-01-02 17:00:04"
+  "crawl_time": "2027-01-02 18:00:02"
 }
